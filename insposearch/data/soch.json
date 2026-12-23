@@ -2,7 +2,7 @@
   "sourceId": "soch",
   "sourceName": "Swedish Open Cultural Heritage",
   "schemaVersion": 1,
-  "lastFetched": "2026-12-22T02:11:11.557Z",
+  "lastFetched": "2026-12-23T02:11:40.557Z",
   "items": [
     {
       "img": "https://ems.dimu.org/image/019EGJhcjvDFN?dimension=600x600",
@@ -18,7 +18,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007109/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007109/image.jpg",
       "title": {
-        "@id": "_:05499989308f0b28904de6e3c3327ed6"
+        "@id": "_:9399ef8e23a8aff324f4a2e3cacfd5e0"
       },
       "source": "soch",
       "tags": [
@@ -29,7 +29,9 @@
     {
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007105/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007105/image.jpg",
-      "title": "Nationalmuseum, Stockholm",
+      "title": {
+        "@id": "_:ec8116314cf1122bf9d26faa68f2ec2b"
+      },
       "source": "soch",
       "tags": [
         "portrait"
@@ -59,7 +61,9 @@
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2181038/bild-1913.06.0245.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2181038/bild-1913.06.0245.jpg",
-      "title": "Merina",
+      "title": {
+        "@id": "_:e2fcdcc13fbba582ebed215362250329"
+      },
       "source": "soch",
       "tags": [
         "portrait"
@@ -69,7 +73,7 @@
     {
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007097/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007097/image.jpg",
-      "title": "Dinkelspiel, Max",
+      "title": "Nationalmuseum, Stockholm",
       "source": "soch",
       "tags": [
         "portrait"
@@ -80,7 +84,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007113/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007113/image.jpg",
       "title": {
-        "@id": "_:efa15f5c689e99af223b619e673911fd"
+        "@id": "_:328ab225951f8cfc6c84fa971fd13ca2"
       },
       "source": "soch",
       "tags": [
@@ -92,35 +96,13 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/3882557/0779.0547.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/3882557/0779.0547.jpg",
       "title": {
-        "@id": "_:838436ed7c3b3b9d955c0949fb42f04c"
+        "@id": "_:8bf5e751cdb28979cd9dfe1913d52e6f"
       },
       "source": "soch",
       "tags": [
         "portrait"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/3882554"
-    },
-    {
-      "img": "https://ems.dimu.org/image/0334ASe72d8i?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0334ASe72d8i?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "portrait"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021018604153"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007093/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007093/image.jpg",
-      "title": {
-        "@id": "_:b4350d6b15309c78c33a3fcef2a286a4"
-      },
-      "source": "soch",
-      "tags": [
-        "portrait"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3104852"
     },
     {
       "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1418126/GMA_10203.jpg",
@@ -133,11 +115,29 @@
       "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/1418117"
     },
     {
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007093/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4007093/image.jpg",
+      "title": "Dinkelspiel, Max",
+      "source": "soch",
+      "tags": [
+        "portrait"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3104852"
+    },
+    {
+      "img": "https://ems.dimu.org/image/0334ASe72d8i?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/0334ASe72d8i?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "portrait"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021018604153"
+    },
+    {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/3835488/0760.0057.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/3835488/0760.0057.jpg",
-      "title": {
-        "@id": "_:15c08f9eca406e9b2bbf7ec14d5af648"
-      },
+      "title": "Hedengren [?]",
       "source": "soch",
       "tags": [
         "portrait"
@@ -148,7 +148,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1569991/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1569991/image.jpg",
       "title": {
-        "@id": "_:e0f9131449020702b1e7dc6299891c6d"
+        "@id": "_:f1b1037dc031fde66588cff87bbebeec"
       },
       "source": "soch",
       "tags": [
@@ -220,7 +220,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26227947/0810.0026_pasiktbak.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26227947/0810.0026_pasiktbak.jpg",
       "title": {
-        "@id": "_:692daaf55038d6ab09288af53a3f7589"
+        "@id": "_:5eb126f1b4f3abd2626cffd30ccc9ab6"
       },
       "source": "soch",
       "tags": [
@@ -231,7 +231,9 @@
     {
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/5079539/C06809.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/5079539/C06809.jpg",
-      "title": "Lindros, John",
+      "title": {
+        "@id": "_:4c752f530279ce8835a4afb5356df7d7"
+      },
       "source": "soch",
       "tags": [
         "landscape"
@@ -359,24 +361,14 @@
       "sourceUrl": "https://digitaltmuseum.se/011015013684"
     },
     {
-      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/513286/GM_40307.jpg",
-      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/513286/GM_40307.jpg",
+      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/3990377/GM_40302.bild1.jpg",
+      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/3990377/GM_40302.bild1.jpg",
       "title": "bilder, tavla, kopparstick, Architectura Navalis",
       "source": "soch",
       "tags": [
         "architecture"
       ],
       "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/32054"
-    },
-    {
-      "img": "https://ems.dimu.org/image/032s8Z6vXtiU?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032s8Z6vXtiU?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "fashion"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/011013855749"
     },
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/3613920/00137_CIRKULART-MODE-MINI4.jpg",
@@ -389,10 +381,20 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/3613917"
     },
     {
+      "img": "https://ems.dimu.org/image/012s8Z6vXtiW?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/012s8Z6vXtiW?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "fashion"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/011013855749"
+    },
+    {
       "img": "https://jlm.kulturhotell.se/files/fullsize/0bd7d193eaeb7fcc7e3a2060eefec2ff.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/0bd7d193eaeb7fcc7e3a2060eefec2ff.jpg",
       "title": {
-        "@id": "_:e5e8807c33a25145b5f6913672bd3ad1"
+        "@id": "_:df1472c1aa92cf36b352d2f32b3eba05"
       },
       "source": "soch",
       "tags": [
@@ -404,7 +406,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/3044a840c72c9507ab628c59cb6407c5.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/3044a840c72c9507ab628c59cb6407c5.jpg",
       "title": {
-        "@id": "_:9c0e5eb0d3d0f16b05f64bc3789d2516"
+        "@id": "_:748a1f58967a2def6396d3f7d7e520e6"
       },
       "source": "soch",
       "tags": [
@@ -416,7 +418,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/4dd29ba3afc6beec038a08a33c8e7eb7.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/4dd29ba3afc6beec038a08a33c8e7eb7.jpg",
       "title": {
-        "@id": "_:6ade20680b01f874636736ee84e19f96"
+        "@id": "_:27060f178544b639f64def6decd28e7c"
       },
       "source": "soch",
       "tags": [
@@ -428,7 +430,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/ce3e9b910c140a23392b26c6437276a7.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/ce3e9b910c140a23392b26c6437276a7.jpg",
       "title": {
-        "@id": "_:91afc0bf66ce8e393654de745e9aa65a"
+        "@id": "_:cc8755f6b5d78202258d887c055a5ea6"
       },
       "source": "soch",
       "tags": [
@@ -440,7 +442,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/b0311c7b78b72e78b539b1d26577f6da.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/b0311c7b78b72e78b539b1d26577f6da.jpg",
       "title": {
-        "@id": "_:3f9b43cc87e2be39cb493dc04769f43a"
+        "@id": "_:f0f45004df647783aa6a2d5e013c248e"
       },
       "source": "soch",
       "tags": [
@@ -452,7 +454,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/10717b70ab943c84c5559eda118f0dfa.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/10717b70ab943c84c5559eda118f0dfa.jpg",
       "title": {
-        "@id": "_:327c488bc9b4149dda3e8b6a40c59880"
+        "@id": "_:2acf57b0cd6e5802211ca36245dc21f8"
       },
       "source": "soch",
       "tags": [
@@ -464,7 +466,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/3e201c6d797d61356dc70ca5f340d326.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/3e201c6d797d61356dc70ca5f340d326.jpg",
       "title": {
-        "@id": "_:9304bec643b48978f86284fae9ba6c36"
+        "@id": "_:17c88f014794c2688b0b1a6573eb9b54"
       },
       "source": "soch",
       "tags": [
@@ -476,7 +478,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/62bf6878f71728154b2583cee3cd244e.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/62bf6878f71728154b2583cee3cd244e.jpg",
       "title": {
-        "@id": "_:d3f0d174292cbe688d04dd376c2927f9"
+        "@id": "_:85bed9f8d8449055d75f5efb6591acaa"
       },
       "source": "soch",
       "tags": [
@@ -488,7 +490,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/af01940deea9cf119a9bd93fdfd8be6e.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/af01940deea9cf119a9bd93fdfd8be6e.jpg",
       "title": {
-        "@id": "_:91848927cbf771f26eb091bc2b0d8ab9"
+        "@id": "_:8955c6780d3f620355ee92d2e8786029"
       },
       "source": "soch",
       "tags": [
@@ -500,7 +502,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/630b03580c2dc8a0a1d7cccf0b41b8fe.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/630b03580c2dc8a0a1d7cccf0b41b8fe.jpg",
       "title": {
-        "@id": "_:8d8fe1aec44c2a7e1b48fff2b50c2959"
+        "@id": "_:62b2c7edb7162d1122dee5ffcf2f957f"
       },
       "source": "soch",
       "tags": [
@@ -512,7 +514,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/7b9fe535ce4056e68772b6fd1f602b35.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/7b9fe535ce4056e68772b6fd1f602b35.jpg",
       "title": {
-        "@id": "_:0940b7f47f20ffa2701c3c4d550d676f"
+        "@id": "_:00c79189ce70aea0ebd79baa7afc81b7"
       },
       "source": "soch",
       "tags": [
@@ -524,7 +526,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/64d262b1a123df6ed9cc0db569a3d612.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/64d262b1a123df6ed9cc0db569a3d612.jpg",
       "title": {
-        "@id": "_:f1c6cce0cb57cb5d642082612996e242"
+        "@id": "_:70c0d97cf68e90d4920a42fe6ede9941"
       },
       "source": "soch",
       "tags": [
@@ -536,7 +538,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/f7f89b50b6054df22be173504d0eb2cc.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/f7f89b50b6054df22be173504d0eb2cc.jpg",
       "title": {
-        "@id": "_:52a2508dec3a5aa3712866272226e45f"
+        "@id": "_:d813a5cf664864a0c3bccb9bb94aaf75"
       },
       "source": "soch",
       "tags": [
@@ -548,7 +550,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/f3372acaa9121977c76c22bfe776e78a.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/f3372acaa9121977c76c22bfe776e78a.jpg",
       "title": {
-        "@id": "_:317953b069613a6effcaa869330535c7"
+        "@id": "_:f2fd0d92fc656f20b450e211a214e4c8"
       },
       "source": "soch",
       "tags": [
@@ -560,7 +562,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/f5639495ed5b126e99662431f974e5da.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/f5639495ed5b126e99662431f974e5da.jpg",
       "title": {
-        "@id": "_:1b48adc0292c96d5b919a9101ee0898d"
+        "@id": "_:a3cc11132e29845f7ccd67e5227e9c74"
       },
       "source": "soch",
       "tags": [
@@ -572,7 +574,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/c9e01c6bfab9356bcab12fa5ebd8cd22.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/c9e01c6bfab9356bcab12fa5ebd8cd22.jpg",
       "title": {
-        "@id": "_:1aa9f3a242b509255309e1a4853c3b0b"
+        "@id": "_:39b66cbf490a4fc61104ce8746b99219"
       },
       "source": "soch",
       "tags": [
@@ -584,7 +586,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/cd4046fdc7762f6c1206699764a5ee78.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/cd4046fdc7762f6c1206699764a5ee78.jpg",
       "title": {
-        "@id": "_:b12592d19c61ce2e5f5ed7e6e5977eba"
+        "@id": "_:7839a19745050dc50f7fd670ef3c3542"
       },
       "source": "soch",
       "tags": [
@@ -596,7 +598,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/3b84f7a576f64da63bc067268940c247.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/3b84f7a576f64da63bc067268940c247.jpg",
       "title": {
-        "@id": "_:766bd8ad58b45bcd47e585800fff13cd"
+        "@id": "_:7d138582e4c5fd700f98fee48dab0a3a"
       },
       "source": "soch",
       "tags": [
@@ -608,7 +610,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/9a83b403c6e04c85661e9bee31d84bcd.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/9a83b403c6e04c85661e9bee31d84bcd.jpg",
       "title": {
-        "@id": "_:cf01adbfb0fb90bdb5606d70be6da1a0"
+        "@id": "_:8bb706444f9088f648f3fd3a7991cca2"
       },
       "source": "soch",
       "tags": [
@@ -620,7 +622,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/b049258c36b3595c0f3c773c54358c68.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/b049258c36b3595c0f3c773c54358c68.jpg",
       "title": {
-        "@id": "_:2ff71b8cccac77f4a9166ad8ca2001dc"
+        "@id": "_:08de69cd43f96e75d1d6eca9fce7bd5a"
       },
       "source": "soch",
       "tags": [
@@ -632,7 +634,7 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/5d60f1ac197fc8afb4d3a753c4c30d49.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/5d60f1ac197fc8afb4d3a753c4c30d49.jpg",
       "title": {
-        "@id": "_:1d2ee056baab20b3388915d6d091a1ec"
+        "@id": "_:40f596218c83a1976dc33f118156e543"
       },
       "source": "soch",
       "tags": [
@@ -644,23 +646,13 @@
       "img": "https://jlm.kulturhotell.se/files/fullsize/71e806278292f0d6de6e0b62258fcb55.jpg",
       "thumb": "https://jlm.kulturhotell.se/files/fullsize/71e806278292f0d6de6e0b62258fcb55.jpg",
       "title": {
-        "@id": "_:ffae0f455f489a6e3fb0be2679d9ba9f"
+        "@id": "_:ab5bd38525185c570a064b007b1a3f44"
       },
       "source": "soch",
       "tags": [
         "nature"
       ],
       "sourceUrl": "https://jlm.kulturhotell.se/objects/c60-335047/"
-    },
-    {
-      "img": "https://ems.dimu.org/image/032wXWjR7s24?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032wXWjR7s24?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "texture"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021016013261"
     },
     {
       "img": "https://ems.dimu.org/image/022wXWjR7rwh?dimension=600x600",
@@ -671,6 +663,16 @@
         "texture"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021016013256"
+    },
+    {
+      "img": "https://ems.dimu.org/image/032wXWjR7s24?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/032wXWjR7s24?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "texture"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021016013261"
     },
     {
       "img": "https://ems.dimu.org/image/022wXWjR7s28?dimension=600x600",
@@ -716,7 +718,7 @@
       "img": "https://samlingar.regionmuseet.se/files/fullsize/a8ff1d6860bae456e6b2109b91b7ef4b.jpg",
       "thumb": "https://samlingar.regionmuseet.se/files/fullsize/a8ff1d6860bae456e6b2109b91b7ef4b.jpg",
       "title": {
-        "@id": "_:c9a2097da9ec66bf5a5130540d4e96c9"
+        "@id": "_:c61bbc7e3868ccb389c8c1dde771c029"
       },
       "source": "soch",
       "tags": [
@@ -728,7 +730,7 @@
       "img": "https://samlingar.regionmuseet.se/files/fullsize/5a4e859fa5deb736aad38e5ee26a43e5.jpg",
       "thumb": "https://samlingar.regionmuseet.se/files/fullsize/5a4e859fa5deb736aad38e5ee26a43e5.jpg",
       "title": {
-        "@id": "_:a10b6d2e8898fae2e760443e25a9083f"
+        "@id": "_:b85b01c7d6c230b726ee77279deee45a"
       },
       "source": "soch",
       "tags": [
@@ -770,7 +772,7 @@
       "img": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/97445cda7d7ad9182878f8ad8bbd6fc9.jpg",
       "thumb": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/97445cda7d7ad9182878f8ad8bbd6fc9.jpg",
       "title": {
-        "@id": "_:bb3ab13090d1f324736305c74b581bfd"
+        "@id": "_:daf6ecefdbefbc46c6776069d4bdf51e"
       },
       "source": "soch",
       "tags": [
@@ -801,7 +803,7 @@
     {
       "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/839643/Like+deer+in+the+light%2C+2014.jpg",
       "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/839643/Like+deer+in+the+light%2C+2014.jpg",
-      "title": "Foley, Matthew",
+      "title": "Like deer in the light, 2014, Like deer in the light",
       "source": "soch",
       "tags": [
         "light"
@@ -829,16 +831,6 @@
       "sourceUrl": "https://digitaltmuseum.se/021018098533"
     },
     {
-      "img": "https://ems.dimu.org/image/022wZVouoWkw?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/022wZVouoWkw?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "light"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021016322072"
-    },
-    {
       "img": "https://ems.dimu.org/image/032wZVouoWkv?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/032wZVouoWkv?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -849,24 +841,24 @@
       "sourceUrl": "https://digitaltmuseum.se/021016322071"
     },
     {
-      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/837043/Orfila%2C+2014.jpg",
-      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/837043/Orfila%2C+2014.jpg",
-      "title": "Stengel, Tilo [föreställningsfoto], Battisti, Jubal [föreställningsfoto]",
-      "source": "soch",
-      "tags": [
-        "light"
-      ],
-      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/836508"
-    },
-    {
-      "img": "https://ems.dimu.org/image/0331wy7mcF6f?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0331wy7mcF6f?dimension=600x600",
+      "img": "https://ems.dimu.org/image/022wZVouoWkw?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/022wZVouoWkw?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
         "light"
       ],
-      "sourceUrl": "https://digitaltmuseum.se/021017898407"
+      "sourceUrl": "https://digitaltmuseum.se/021016322072"
+    },
+    {
+      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/837032/Frekvens%2C+2014.jpg",
+      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/837032/Frekvens%2C+2014.jpg",
+      "title": "Northern (de)Lights, 2014, Northern (de)Lights",
+      "source": "soch",
+      "tags": [
+        "light"
+      ],
+      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/836508"
     },
     {
       "img": "https://ems.dimu.org/image/0231wy7mcF6e?dimension=600x600",
@@ -879,6 +871,16 @@
       "sourceUrl": "https://digitaltmuseum.se/021017898405"
     },
     {
+      "img": "https://ems.dimu.org/image/0331wy7mcF6f?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/0331wy7mcF6f?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "light"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021017898407"
+    },
+    {
       "img": "https://ems.dimu.org/image/012s9YXnzyr1?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/012s9YXnzyr1?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -889,8 +891,8 @@
       "sourceUrl": "https://digitaltmuseum.se/011024053603"
     },
     {
-      "img": "https://ems.dimu.org/image/019EE7Ddk4Tbr?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/019EE7Ddk4Tbr?dimension=600x600",
+      "img": "https://ems.dimu.org/image/019EE7Ddk4Tbq?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/019EE7Ddk4Tbq?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -929,10 +931,10 @@
       "sourceUrl": "https://carl.kulturen.com/web/object/82599"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1196789/zoom",
-      "thumb": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1196789/zoom",
+      "img": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1110149/zoom",
+      "thumb": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1110149/zoom",
       "title": {
-        "@id": "_:c76610aaafbac2d6986ccc0a2e93a443"
+        "@id": "_:211040a3688d6c21f1760f44c114dbc9"
       },
       "source": "soch",
       "tags": [
@@ -943,9 +945,7 @@
     {
       "img": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1196793/zoom",
       "thumb": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1196793/zoom",
-      "title": {
-        "@id": "_:553d93fd1f0a90b55ac15b746282736e"
-      },
+      "title": "Stolper Galleries",
       "source": "soch",
       "tags": [
         "shadow"
@@ -1003,8 +1003,8 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1779209"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26793138/0797.0008_pasikt.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26793138/0797.0008_pasikt.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26793142/0797.0008_pasiktbak.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26793142/0797.0008_pasiktbak.jpg",
       "title": "British Museum, London, Larsson, Karl Erik",
       "source": "soch",
       "tags": [
@@ -1025,7 +1025,9 @@
     {
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4073763/15301D.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4073763/15301D.jpg",
-      "title": "Kaneberg, Ove",
+      "title": {
+        "@id": "_:0b988b16c698a7192ea07e2d695e64cc"
+      },
       "source": "soch",
       "tags": [
         "shadow"
@@ -1045,7 +1047,9 @@
     {
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4073931/15304D.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4073931/15304D.jpg",
-      "title": "Kaneberg, Ove",
+      "title": {
+        "@id": "_:720b72f58da96224be30043bf1f547b0"
+      },
       "source": "soch",
       "tags": [
         "shadow"
@@ -1056,7 +1060,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344779/1115.0101.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344779/1115.0101.jpg",
       "title": {
-        "@id": "_:37d6ddc2787a1fc585ca9d1fa5368743"
+        "@id": "_:47dc8710d0d18de55f2e7b64c3535646"
       },
       "source": "soch",
       "tags": [
@@ -1067,36 +1071,12 @@
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344769/1115.0099.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344769/1115.0099.jpg",
-      "title": {
-        "@id": "_:328f48682bec65a32655ce113c33b025"
-      },
-      "source": "soch",
-      "tags": [
-        "shadow"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344766"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344774/1115.0100.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344774/1115.0100.jpg",
       "title": "Etnografiska museet, Stockholm",
       "source": "soch",
       "tags": [
         "shadow"
       ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344771"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344794/1115.0104.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344794/1115.0104.jpg",
-      "title": {
-        "@id": "_:d15c86cb242d1a78a58d1f55260cb406"
-      },
-      "source": "soch",
-      "tags": [
-        "shadow"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344791"
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344766"
     },
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344784/1115.0102.jpg",
@@ -1107,6 +1087,26 @@
         "shadow"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344781"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344794/1115.0104.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344794/1115.0104.jpg",
+      "title": "Etnografiska museet, Stockholm",
+      "source": "soch",
+      "tags": [
+        "shadow"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344791"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344774/1115.0100.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2344774/1115.0100.jpg",
+      "title": "Etnografiska museet, Stockholm",
+      "source": "soch",
+      "tags": [
+        "shadow"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2344771"
     },
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/4263470/SMK-Skiopt-I_025.jpg",
@@ -1179,8 +1179,8 @@
       "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/3144276"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/10240572/E1A-17_0398.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-om/web/image/zoom/10240572/E1A-17_0398.jpg",
+      "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/10244766/E1A-17_0396.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-om/web/image/zoom/10244766/E1A-17_0396.jpg",
       "title": "brev",
       "source": "soch",
       "tags": [
@@ -1201,7 +1201,7 @@
     {
       "img": "https://carl.kulturen.com/web/image/zoom/1257530/96077_000_02.jpg",
       "thumb": "https://carl.kulturen.com/web/image/zoom/1257530/96077_000_02.jpg",
-      "title": "Hägerdal Rie",
+      "title": "klädmönster",
       "source": "soch",
       "tags": [
         "pattern"
@@ -1212,7 +1212,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2069633/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2069633/image.jpg",
       "title": {
-        "@id": "_:14c4a53df52086e8542c5f52a3314aaf"
+        "@id": "_:73f9541dbed91c6be161d520ac1033df"
       },
       "source": "soch",
       "tags": [
@@ -1371,6 +1371,16 @@
       "sourceUrl": "https://digitaltmuseum.se/021018583428"
     },
     {
+      "img": "https://ems.dimu.org/image/0234ASC1Mc3H?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/0234ASC1Mc3H?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "modern"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021018583429"
+    },
+    {
       "img": "https://ems.dimu.org/image/0334ASC1Mc3J?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/0334ASC1Mc3J?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -1381,14 +1391,14 @@
       "sourceUrl": "https://digitaltmuseum.se/021018583430"
     },
     {
-      "img": "https://ems.dimu.org/image/0234ASC1Mc3K?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0234ASC1Mc3K?dimension=600x600",
+      "img": "https://ems.dimu.org/image/0334ASC1Mc3L?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/0334ASC1Mc3L?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
         "modern"
       ],
-      "sourceUrl": "https://digitaltmuseum.se/021018583431"
+      "sourceUrl": "https://digitaltmuseum.se/021018583432"
     },
     {
       "img": "https://ems.dimu.org/image/0334ASC1Mc3M?dimension=600x600",
@@ -1399,16 +1409,6 @@
         "modern"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021018583433"
-    },
-    {
-      "img": "https://ems.dimu.org/image/0234ASC1Mc3Q?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0234ASC1Mc3Q?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "modern"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021018583436"
     },
     {
       "img": "https://ems.dimu.org/image/0334ASC1Mc3N?dimension=600x600",
@@ -1431,6 +1431,16 @@
       "sourceUrl": "https://digitaltmuseum.se/021018583437"
     },
     {
+      "img": "https://ems.dimu.org/image/0234ASC1Mc3K?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/0234ASC1Mc3K?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "modern"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021018583431"
+    },
+    {
       "img": "https://ems.dimu.org/image/0334ASC1Mc3P?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/0334ASC1Mc3P?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -1441,24 +1451,14 @@
       "sourceUrl": "https://digitaltmuseum.se/021018583435"
     },
     {
-      "img": "https://ems.dimu.org/image/0234ASC1Mc3H?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0234ASC1Mc3H?dimension=600x600",
+      "img": "https://ems.dimu.org/image/0234ASC1Mc3Q?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/0234ASC1Mc3Q?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
         "modern"
       ],
-      "sourceUrl": "https://digitaltmuseum.se/021018583429"
-    },
-    {
-      "img": "https://ems.dimu.org/image/0334ASC1Mc3L?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0334ASC1Mc3L?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "modern"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021018583432"
+      "sourceUrl": "https://digitaltmuseum.se/021018583436"
     },
     {
       "img": "https://ems.dimu.org/image/012s8Z6u3u46?dimension=600x600",
@@ -1544,33 +1544,13 @@
       "img": "https://samlingar.regionmuseet.se/files/fullsize/ac8be5bf010396ff0da8d0804914124f.jpg",
       "thumb": "https://samlingar.regionmuseet.se/files/fullsize/ac8be5bf010396ff0da8d0804914124f.jpg",
       "title": {
-        "@id": "_:ab70e68d01cd14fec27a4ad619ba86f4"
+        "@id": "_:42a54482f6ee03f0d5c00afa97a7e2b9"
       },
       "source": "soch",
       "tags": [
         "minimal"
       ],
       "sourceUrl": "https://samlingar.regionmuseet.se/objects/c62-49280/"
-    },
-    {
-      "img": "https://ems.dimu.org/image/032wYzp6FuFP?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032wYzp6FuFP?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "minimal"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/011023806882"
-    },
-    {
-      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265655/GTM_818_4.jpg",
-      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265655/GTM_818_4.jpg",
-      "title": "sättstycken",
-      "source": "soch",
-      "tags": [
-        "minimal"
-      ],
-      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/223376"
     },
     {
       "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265652/GTM_818_3.jpg",
@@ -1581,6 +1561,26 @@
         "minimal"
       ],
       "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/223375"
+    },
+    {
+      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265649/GTM_818_2.jpg",
+      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265649/GTM_818_2.jpg",
+      "title": "sättstycken",
+      "source": "soch",
+      "tags": [
+        "minimal"
+      ],
+      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/223374"
+    },
+    {
+      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265655/GTM_818_4.jpg",
+      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/265655/GTM_818_4.jpg",
+      "title": "sättstycken",
+      "source": "soch",
+      "tags": [
+        "minimal"
+      ],
+      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/223376"
     },
     {
       "img": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/c3be06d070edcdb4f4ed221129aba63d.jpg",
@@ -1596,7 +1596,7 @@
       "img": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/78a3e7a0fc297a9ca36683c4ad8fa8bc.jpg",
       "thumb": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/78a3e7a0fc297a9ca36683c4ad8fa8bc.jpg",
       "title": {
-        "@id": "_:a66cc273aa9a6b27cafc31950e2fbc38"
+        "@id": "_:9720cfd27406f819eaa35a095101070b"
       },
       "source": "soch",
       "tags": [
@@ -1665,8 +1665,8 @@
       "sourceUrl": "https://digitaltmuseum.se/011015013973"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2434074/0321.p.0003_pasikt.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2434074/0321.p.0003_pasikt.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2434070/0321.p.0003_bearb.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2434070/0321.p.0003_bearb.jpg",
       "title": "Cronholm, Folke",
       "source": "soch",
       "tags": [
@@ -1683,16 +1683,6 @@
         "water"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/2434058"
-    },
-    {
-      "img": "https://ems.dimu.org/image/019EGKD4UmGWQ?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/019EGKD4UmGWQ?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "water"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/0210114931384"
     },
     {
       "img": "https://ems.dimu.org/image/032wZW33qq2R?dimension=600x600",
@@ -1745,16 +1735,6 @@
       "sourceUrl": "https://digitaltmuseum.se/021015763616"
     },
     {
-      "img": "https://ems.dimu.org/image/02346xgyWpks?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/02346xgyWpks?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "forest"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021018292291"
-    },
-    {
       "img": "https://ems.dimu.org/image/02346xgyWpkv?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/02346xgyWpkv?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -1765,8 +1745,18 @@
       "sourceUrl": "https://digitaltmuseum.se/021018292296"
     },
     {
-      "img": "https://ems.dimu.org/image/022wZVakLEvN?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/022wZVakLEvN?dimension=600x600",
+      "img": "https://ems.dimu.org/image/02346xgyWpks?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/02346xgyWpks?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "forest"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021018292291"
+    },
+    {
+      "img": "https://ems.dimu.org/image/022wZVakLEvM?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/022wZVakLEvM?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -1793,6 +1783,16 @@
         "forest"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021018396569"
+    },
+    {
+      "img": "https://ems.dimu.org/image/03346xgyWpkw?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/03346xgyWpkw?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "forest"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021018292295"
     },
     {
       "img": "https://ems.dimu.org/image/0331yTCa9Z13?dimension=600x600",
@@ -1845,18 +1845,8 @@
       "sourceUrl": "https://digitaltmuseum.se/021018069521"
     },
     {
-      "img": "https://ems.dimu.org/image/03346xgyWpkw?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/03346xgyWpkw?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "forest"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021018292295"
-    },
-    {
-      "img": "https://ems.dimu.org/image/02347x7k4diu?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/02347x7k4diu?dimension=600x600",
+      "img": "https://ems.dimu.org/image/02347x7k4doL?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/02347x7k4doL?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -1918,13 +1908,23 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3750820/representation",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3750820/representation",
       "title": {
-        "@id": "_:19fe7e0193df03f6ac0c2e8e33a1d577"
+        "@id": "_:5d1b9ee7961563c52e7d4517822a4bc4"
       },
       "source": "soch",
       "tags": [
         "flower"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3009326"
+    },
+    {
+      "img": "https://ems.dimu.org/image/032wZWG8tUiN?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/032wZWG8tUiN?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "flower"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021026355493"
     },
     {
       "img": "https://ems.dimu.org/image/032yjzUm9wVa?dimension=600x600",
@@ -1935,16 +1935,6 @@
         "flower"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021017014574"
-    },
-    {
-      "img": "https://ems.dimu.org/image/032wZWG8tUiM?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032wZWG8tUiM?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "flower"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021026355493"
     },
     {
       "img": "https://ems.dimu.org/image/032wZ1bzxh6D?dimension=600x600",
@@ -1967,9 +1957,19 @@
       "sourceUrl": "https://digitaltmuseum.se/021017898205"
     },
     {
+      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833601/GM_30695_24.bild2.jpg",
+      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833601/GM_30695_24.bild2.jpg",
+      "title": "förstamajblomma, rocknål, nål, majblomma, pin, viol, first of may flower, may flower",
+      "source": "soch",
+      "tags": [
+        "flower"
+      ],
+      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/963232"
+    },
+    {
       "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833508/GM_30378_4_4.bild1.jpg",
       "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833508/GM_30378_4_4.bild1.jpg",
-      "title": "Majblommans riksförbund",
+      "title": "Johansson, Gunnar",
       "source": "soch",
       "tags": [
         "flower"
@@ -1989,7 +1989,7 @@
     {
       "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833242/GM_30378_3_4.bild1.jpg",
       "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833242/GM_30378_3_4.bild1.jpg",
-      "title": "nål, förstamajblomma, pin, rocknål, majblomma, may flower, first of may flower",
+      "title": "Majblommans riksförbund",
       "source": "soch",
       "tags": [
         "flower"
@@ -1997,19 +1997,9 @@
       "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/1833203"
     },
     {
-      "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833232/GM_30378_3_3.bild1.jpg",
-      "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/1833232/GM_30378_3_3.bild1.jpg",
-      "title": "Majblommans riksförbund",
-      "source": "soch",
-      "tags": [
-        "flower"
-      ],
-      "sourceUrl": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/1833202"
-    },
-    {
       "img": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/833428/Animalen%2C+1979.jpg",
       "thumb": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/image/zoom/833428/Animalen%2C+1979.jpg",
-      "title": "Stora teatern",
+      "title": "arkivalier, teaterprogram, program, Animalen",
       "source": "soch",
       "tags": [
         "animal"
@@ -2139,7 +2129,7 @@
     {
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3640332/representation",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3640332/representation",
-      "title": "Statens Historiska museum",
+      "title": "beaker",
       "source": "soch",
       "tags": [
         "geometric"
@@ -2157,9 +2147,9 @@
       "sourceUrl": "https://digitaltmuseum.se/021046827450"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3797124/representation",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3797124/representation",
-      "title": "pyxis",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3797120/representation",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3797120/representation",
+      "title": "Nationalmuseum, Stockholm",
       "source": "soch",
       "tags": [
         "geometric"
@@ -2167,14 +2157,28 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3103679"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730188/0820.0008_bak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730188/0820.0008_bak.jpg",
-      "title": "Alfredo Hugo Li Mau",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730184/0820.0008.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730184/0820.0008.jpg",
+      "title": {
+        "@id": "_:09e5c88de2139723a18105cdd76af9e6"
+      },
       "source": "soch",
       "tags": [
         "geometric"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/25730181"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730206/0820.0010_bak.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730206/0820.0010_bak.jpg",
+      "title": {
+        "@id": "_:f552d11b437222007c51a0ed3dd019a3"
+      },
+      "source": "soch",
+      "tags": [
+        "geometric"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/25730199"
     },
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730175/0820.0007.jpg",
@@ -2187,20 +2191,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/25730172"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730206/0820.0010_bak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730206/0820.0010_bak.jpg",
-      "title": "Alfredo Hugo Li Mau",
-      "source": "soch",
-      "tags": [
-        "geometric"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/25730199"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730224/0820.0012_bak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730224/0820.0012_bak.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730220/0820.0012.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730220/0820.0012.jpg",
       "title": {
-        "@id": "_:7f8673651ce3fc8d0eeb926777bb1e94"
+        "@id": "_:391a1e4b0efb692bbbfe5fdfcbe5028c"
       },
       "source": "soch",
       "tags": [
@@ -2209,10 +2203,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/25730217"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730161/0820.0005_bak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730161/0820.0005_bak.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730157/0820.0005.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25730157/0820.0005.jpg",
       "title": {
-        "@id": "_:2db182b886be3c67247d0ba8289beb8c"
+        "@id": "_:0b1af7fa98de08a352272885b92d7e0d"
       },
       "source": "soch",
       "tags": [
@@ -2221,8 +2215,8 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/25730154"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2327366/0899.a.0145_rambak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2327366/0899.a.0145_rambak.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2327358/0899.a.0145_dia.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2327358/0899.a.0145_dia.jpg",
       "title": "Hultén, Oskar Eric Gunnar",
       "source": "soch",
       "tags": [
@@ -2234,7 +2228,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2049557/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2049557/image.jpg",
       "title": {
-        "@id": "_:e2965250bd8f8f8d885a7f4f05532bdb"
+        "@id": "_:9e58a0a0e9a42eb7ca49bd362bc74035"
       },
       "source": "soch",
       "tags": [
@@ -2246,7 +2240,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/5273014/C07466%28bearb-auto%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/5273014/C07466%28bearb-auto%29.jpg",
       "title": {
-        "@id": "_:efa5639837f0d33754839266ee1e4534"
+        "@id": "_:28601153af8f918bbd996ec8cb5bc6f1"
       },
       "source": "soch",
       "tags": [
@@ -2258,7 +2252,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4340860/000009%28Utl%C3%A5nMagasinIIILikeAPrayer%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4340860/000009%28Utl%C3%A5nMagasinIIILikeAPrayer%29.jpg",
       "title": {
-        "@id": "_:5b60e776b15a04ddfe6d25d017ceb8fe"
+        "@id": "_:72d5a035c2b2e8a000a06ff160266ba3"
       },
       "source": "soch",
       "tags": [
@@ -2267,8 +2261,8 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4340855"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1577970/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1577970/image.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1577974/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1577974/image.jpg",
       "title": "fotpall, sculpture, skulptur",
       "source": "soch",
       "tags": [
@@ -2280,7 +2274,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1579028/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1579028/image.jpg",
       "title": {
-        "@id": "_:5339aa84c9631485e21c6e127e3cfc57"
+        "@id": "_:6061d7dce0d8db1e4935726f1ed15087"
       },
       "source": "soch",
       "tags": [
@@ -2291,9 +2285,7 @@
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/3786461/bild-1935.50.4154-9.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/3786461/bild-1935.50.4154-9.jpg",
-      "title": {
-        "@id": "_:551acf14b6758d676c0aa22f87a187cb"
-      },
+      "title": "Hedin, Sven Anders",
       "source": "soch",
       "tags": [
         "sculpture"
@@ -2301,10 +2293,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1302755"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/1067485/121373_1135.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-om/web/image/zoom/1067485/121373_1135.jpg",
+      "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/1067480/121373_1134.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-om/web/image/zoom/1067480/121373_1134.jpg",
       "title": {
-        "@id": "_:d3c964c0f5d8ba08d7cb0bcafdacfafb"
+        "@id": "_:8ec683e9a7efe031a3f12f76457071f3"
       },
       "source": "soch",
       "tags": [
@@ -2316,7 +2308,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759743/representation",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759743/representation",
       "title": {
-        "@id": "_:62264d0adfda59913469347fe4c71337"
+        "@id": "_:5d7292e681ae94252e11df00111be1d3"
       },
       "source": "soch",
       "tags": [
@@ -2325,10 +2317,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3015538"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3996857/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3996857/image.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3996861/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3996861/image.jpg",
       "title": {
-        "@id": "_:e5e011074f4db815db8617333a0d1efa"
+        "@id": "_:01d99a22a4c476fa4aae6cddf5a709dc"
       },
       "source": "soch",
       "tags": [
@@ -2337,22 +2329,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3015700"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3796537/representation",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3796537/representation",
-      "title": {
-        "@id": "_:3c35323e3cb0c34ba9f06bf689906817"
-      },
-      "source": "soch",
-      "tags": [
-        "sculpture"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3102916"
-    },
-    {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2128013/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2128013/image.jpg",
       "title": {
-        "@id": "_:d3300bd7b7128d4a4490cd9b15e5830f"
+        "@id": "_:8a0e036bac060e4d6ac9666625164f53"
       },
       "source": "soch",
       "tags": [
@@ -2361,16 +2341,28 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1016878"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1339249/1936.20.0370.A_iB.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1339249/1936.20.0370.A_iB.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1339246/1936.20.0370.A.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1339246/1936.20.0370.A.jpg",
       "title": {
-        "@id": "_:ab0c1a36317de33139527739d13293de"
+        "@id": "_:b6b272ed3a028379d257b5383c0daaea"
       },
       "source": "soch",
       "tags": [
         "sculpture"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1013062"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3796537/representation",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3796537/representation",
+      "title": {
+        "@id": "_:91f86efb289549a4048a4663ae127aa0"
+      },
+      "source": "soch",
+      "tags": [
+        "sculpture"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3102916"
     },
     {
       "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/392524/representation",
@@ -2386,7 +2378,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/27271748/9000.26.1343+%281%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/27271748/9000.26.1343+%281%29.jpg",
       "title": {
-        "@id": "_:42e8e80cfbdcc59655d35cab63e597f2"
+        "@id": "_:4609c9ac7f2b3fb464f679036b65ee66"
       },
       "source": "soch",
       "tags": [
@@ -2535,10 +2527,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-om/web/object/109853"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759451/representation",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759451/representation",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759455/representation",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759455/representation",
       "title": {
-        "@id": "_:d774c7a747c7d1b1a283467ce320e1cf"
+        "@id": "_:ea9568500934459b372e5d4368602c3b"
       },
       "source": "soch",
       "tags": [
@@ -2547,26 +2539,16 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3013800"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1320809/1991.08.0022.C.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1320809/1991.08.0022.C.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1320788/1991.08.0022.C_alt.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1320788/1991.08.0022.C_alt.jpg",
       "title": {
-        "@id": "_:d5e066a2411d8093cb8ee86deef2c82f"
+        "@id": "_:38244447997b31f00da510a9b2ba5a6d"
       },
       "source": "soch",
       "tags": [
         "textile"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1006605"
-    },
-    {
-      "img": "https://ems.dimu.org/image/069ELgfvq6dFK?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/069ELgfvq6dFK?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "textile"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/0210216428782"
     },
     {
       "img": "https://ems.dimu.org/image/069ELhAMt26sM?dimension=600x600",
@@ -2579,6 +2561,16 @@
       "sourceUrl": "https://digitaltmuseum.se/0210216471340"
     },
     {
+      "img": "https://ems.dimu.org/image/069ELgfvq6dFK?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/069ELgfvq6dFK?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "textile"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/0210216428782"
+    },
+    {
       "img": "https://ems.dimu.org/image/069ELhAMt26sP?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/069ELhAMt26sP?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -2589,16 +2581,6 @@
       "sourceUrl": "https://digitaltmuseum.se/0210216471343"
     },
     {
-      "img": "https://ems.dimu.org/image/069EJYBU1kocy?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/069EJYBU1kocy?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "textile"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/0210215787053"
-    },
-    {
       "img": "https://ems.dimu.org/image/069EJYBU1m8VZ?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/069EJYBU1m8VZ?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -2607,6 +2589,16 @@
         "textile"
       ],
       "sourceUrl": "https://digitaltmuseum.se/0210215787077"
+    },
+    {
+      "img": "https://ems.dimu.org/image/069EJYBU1kocy?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/069EJYBU1kocy?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "textile"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/0210215787053"
     },
     {
       "img": "https://ems.dimu.org/image/069ELiAgtux5a?dimension=600x600",
@@ -2632,7 +2624,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1320794/1991.08.0019.C-D.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1320794/1991.08.0019.C-D.jpg",
       "title": {
-        "@id": "_:90c349992ca0291888dd3783543d156d"
+        "@id": "_:4b3a58e09a91db324f316b9a9be1ee59"
       },
       "source": "soch",
       "tags": [
@@ -2731,16 +2723,6 @@
       "sourceUrl": "https://carl.kulturen.com/web/object/2437491"
     },
     {
-      "img": "https://ems.dimu.org/image/069ELgfvq6x7s?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/069ELgfvq6x7s?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "textile"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/0210216428786"
-    },
-    {
       "img": "https://ems.dimu.org/image/069ELhAMt26nu?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/069ELhAMt26nu?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -2761,10 +2743,20 @@
       "sourceUrl": "https://digitaltmuseum.se/0210216471342"
     },
     {
+      "img": "https://ems.dimu.org/image/069ELgfvq6x7s?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/069ELgfvq6x7s?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "textile"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/0210216428786"
+    },
+    {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1129775/1914.19.0007.A.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1129775/1914.19.0007.A.jpg",
       "title": {
-        "@id": "_:2a56e045138c746a7ad233723ff86650"
+        "@id": "_:5c7f36760bdcced0a79b08614fd8ae3d"
       },
       "source": "soch",
       "tags": [
@@ -2813,16 +2805,6 @@
       "sourceUrl": "https://digitaltmuseum.se/021017074185"
     },
     {
-      "img": "https://ems.dimu.org/image/019EGHCrj9uRv?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/019EGHCrj9uRv?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "ruins"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/0210114588839"
-    },
-    {
       "img": "https://ems.dimu.org/image/0138Wv5iJVDS?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/0138Wv5iJVDS?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -2831,6 +2813,16 @@
         "ruins"
       ],
       "sourceUrl": "https://digitaltmuseum.se/0210110447782"
+    },
+    {
+      "img": "https://ems.dimu.org/image/019EGHCrj9uRv?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/019EGHCrj9uRv?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "ruins"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/0210114588839"
     },
     {
       "img": "https://lindesberg.kulturhotell.se/files/fullsize/e09cf67bca0b1aa055df44283f68e40a.jpg",
@@ -2873,16 +2865,6 @@
       "sourceUrl": "https://lindesberg.kulturhotell.se/objects/c173-48446/"
     },
     {
-      "img": "https://ems.dimu.org/image/0136MvrHuKy1?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/0136MvrHuKy1?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "ruins"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021019671557"
-    },
-    {
       "img": "https://ems.dimu.org/image/012uPX3BKNvL?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/012uPX3BKNvL?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -2891,6 +2873,16 @@
         "ruins"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021015819881"
+    },
+    {
+      "img": "https://ems.dimu.org/image/012uPX3BKNzd?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/012uPX3BKNzd?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "ruins"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021015819884"
     },
     {
       "img": "https://ems.dimu.org/image/032ymyLDkadK?dimension=600x600",
@@ -3073,16 +3065,6 @@
       "sourceUrl": "https://digitaltmuseum.se/011014713691"
     },
     {
-      "img": "https://ems.dimu.org/image/032ykVUNpK3u?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032ykVUNpK3u?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "sky"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021017102813"
-    },
-    {
       "img": "https://ems.dimu.org/image/032ykVUNpK3t?dimension=600x600",
       "thumb": "https://ems.dimu.org/image/032ykVUNpK3t?dimension=600x600",
       "title": "Swedish Heritage Item",
@@ -3091,6 +3073,16 @@
         "sky"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021017102812"
+    },
+    {
+      "img": "https://ems.dimu.org/image/032ykVUNpK3u?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/032ykVUNpK3u?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "sky"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021017102813"
     },
     {
       "img": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/15541819/NAF-label-12.jpg",
@@ -3113,8 +3105,8 @@
       "sourceUrl": "https://digitaltmuseum.se/0210214796388"
     },
     {
-      "img": "https://ems.dimu.org/image/032wZzaWsryW?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032wZzaWsryW?dimension=600x600",
+      "img": "https://ems.dimu.org/image/032wZzaWsruE?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/032wZzaWsruE?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -3133,8 +3125,8 @@
       "sourceUrl": "https://digitaltmuseum.se/011014866641"
     },
     {
-      "img": "https://ems.dimu.org/image/022sC2q3RzCN?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/022sC2q3RzCN?dimension=600x600",
+      "img": "https://ems.dimu.org/image/042sC2q3RzCQ?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/042sC2q3RzCQ?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -3173,8 +3165,8 @@
       "sourceUrl": "https://digitaltmuseum.se/011013853199"
     },
     {
-      "img": "https://ems.dimu.org/image/032yjyobtabA?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/032yjyobtabA?dimension=600x600",
+      "img": "https://ems.dimu.org/image/022yjyobtaMm?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/022yjyobtaMm?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -3183,8 +3175,8 @@
       "sourceUrl": "https://digitaltmuseum.se/021026970565"
     },
     {
-      "img": "https://ems.dimu.org/image/012uMWwjqvos?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/012uMWwjqvos?dimension=600x600",
+      "img": "https://ems.dimu.org/image/012uMWwjqvor?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/012uMWwjqvor?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
@@ -3193,24 +3185,14 @@
       "sourceUrl": "https://digitaltmuseum.se/011015432126"
     },
     {
-      "img": "https://ems.dimu.org/image/012uMWwjqvtF?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/012uMWwjqvtF?dimension=600x600",
+      "img": "https://ems.dimu.org/image/012uMWwjqvtH?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/012uMWwjqvtH?dimension=600x600",
       "title": "Swedish Heritage Item",
       "source": "soch",
       "tags": [
         "ocean"
       ],
       "sourceUrl": "https://digitaltmuseum.se/011015432133"
-    },
-    {
-      "img": "https://ems.dimu.org/image/012uN2co9DWq?dimension=600x600",
-      "thumb": "https://ems.dimu.org/image/012uN2co9DWq?dimension=600x600",
-      "title": "Swedish Heritage Item",
-      "source": "soch",
-      "tags": [
-        "ocean"
-      ],
-      "sourceUrl": "https://digitaltmuseum.se/021015584586"
     },
     {
       "img": "https://ems.dimu.org/image/0231yT6G1J25?dimension=600x600",
@@ -3221,6 +3203,16 @@
         "ocean"
       ],
       "sourceUrl": "https://digitaltmuseum.se/021018069297"
+    },
+    {
+      "img": "https://ems.dimu.org/image/012uN2co9DWq?dimension=600x600",
+      "thumb": "https://ems.dimu.org/image/012uN2co9DWq?dimension=600x600",
+      "title": "Swedish Heritage Item",
+      "source": "soch",
+      "tags": [
+        "ocean"
+      ],
+      "sourceUrl": "https://digitaltmuseum.se/021015584586"
     },
     {
       "img": "https://ems.dimu.org/image/032waWFXApyd?dimension=600x600",
@@ -3323,46 +3315,10 @@
       "sourceUrl": "https://digitaltmuseum.se/021016301400"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1985177/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1985177/image.jpg",
-      "title": {
-        "@id": "_:af60d79013bd1f05f49267712a58ca9c"
-      },
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979287"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969139/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969139/image.jpg",
-      "title": {
-        "@id": "_:3735309bf31acb4a95ec8fa24ab651da"
-      },
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968832"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979362/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979362/image.jpg",
-      "title": {
-        "@id": "_:e5a6fbaf195131331153b72d3010f31d"
-      },
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979276"
-    },
-    {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969147/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969147/image.jpg",
       "title": {
-        "@id": "_:3cb7d00e106d1adfdb58f392bc03a512"
+        "@id": "_:dc49d61f42f675069fb321652d2e95f0"
       },
       "source": "soch",
       "tags": [
@@ -3373,7 +3329,9 @@
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969179/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969179/image.jpg",
-      "title": "Greenwood, Marianne",
+      "title": {
+        "@id": "_:f194bb8d94259ba8598b45e329410084"
+      },
       "source": "soch",
       "tags": [
         "mountain"
@@ -3384,7 +3342,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979418/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979418/image.jpg",
       "title": {
-        "@id": "_:780d87323f9385c2a10998344fd2ed9d"
+        "@id": "_:c713cacbc6afba4575127504c8fb62f8"
       },
       "source": "soch",
       "tags": [
@@ -3423,53 +3381,9 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968840"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969151/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969151/image.jpg",
-      "title": "Greenwood, Marianne",
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968835"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969175/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969175/image.jpg",
-      "title": {
-        "@id": "_:c37d595f2b09678b3ea5b47f64412410"
-      },
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968841"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979249/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979249/image.jpg",
-      "title": "Greenwood, Marianne",
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979241"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979245/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979245/image.jpg",
-      "title": "Greenwood, Marianne",
-      "source": "soch",
-      "tags": [
-        "mountain"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979240"
-    },
-    {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979426/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979426/image.jpg",
-      "title": {
-        "@id": "_:5b4fb24f6b52926b2e7c09e4d8dc8c1d"
-      },
+      "title": "Greenwood, Marianne",
       "source": "soch",
       "tags": [
         "mountain"
@@ -3479,9 +3393,7 @@
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979390/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979390/image.jpg",
-      "title": {
-        "@id": "_:5335b3f7e35d3489e76d09cfcabc0778"
-      },
+      "title": "Greenwood, Marianne",
       "source": "soch",
       "tags": [
         "mountain"
@@ -3499,19 +3411,71 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968828"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979422/image.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979422/image.jpg",
-      "title": "Greenwood, Marianne",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979249/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979249/image.jpg",
+      "title": {
+        "@id": "_:aefe942058af69190b100aa4d53b1d1b"
+      },
       "source": "soch",
       "tags": [
         "mountain"
       ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979290"
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979241"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979245/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979245/image.jpg",
+      "title": {
+        "@id": "_:bd9107c7e0e201d6b698d04eeecb0dc2"
+      },
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979240"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1985177/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1985177/image.jpg",
+      "title": {
+        "@id": "_:d1a8bec1a7e844068f49412665901c09"
+      },
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979287"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969139/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969139/image.jpg",
+      "title": {
+        "@id": "_:51d2786958850b43de8664ece3360ba2"
+      },
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968832"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979362/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1979362/image.jpg",
+      "title": {
+        "@id": "_:544cee127dfdbbe5cea43b9391a60c98"
+      },
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1979276"
     },
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969187/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969187/image.jpg",
-      "title": "Greenwood, Marianne",
+      "title": {
+        "@id": "_:52663feb9dcbc231299d556b99a5bdc2"
+      },
       "source": "soch",
       "tags": [
         "mountain"
@@ -3522,7 +3486,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969163/image.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969163/image.jpg",
       "title": {
-        "@id": "_:c3fdd3066a5bec3b44533e0f1124f26b"
+        "@id": "_:89f7381e178c33db1cb33441be2c2504"
       },
       "source": "soch",
       "tags": [
@@ -3541,10 +3505,44 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968833"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759379/representation",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759379/representation",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969127/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969127/image.jpg",
       "title": {
-        "@id": "_:14376a31893b9227160f70d059eb534f"
+        "@id": "_:6d27422ca16ef4b7a43280f7d13b8cf2"
+      },
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968829"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969183/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969183/image.jpg",
+      "title": "Greenwood, Marianne",
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968843"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969167/image.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/1969167/image.jpg",
+      "title": {
+        "@id": "_:4f04158e6f8836d722e7aaee69821da2"
+      },
+      "source": "soch",
+      "tags": [
+        "mountain"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/1968839"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759375/representation",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759375/representation",
+      "title": {
+        "@id": "_:d81a51686dfbec4bc64ab4e8d91a61af"
       },
       "source": "soch",
       "tags": [
@@ -3556,7 +3554,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265851/NME+012%3B1-11.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265851/NME+012%3B1-11.jpg",
       "title": {
-        "@id": "_:41973bc41224ff77d015cdf68db6a677"
+        "@id": "_:319cc5bb5c851ffc3a668b8e2a47f919"
       },
       "source": "soch",
       "tags": [
@@ -3565,10 +3563,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/3015822"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265251/MM+34109.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265251/MM+34109.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265246/MM+34109%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265246/MM+34109%282%29.jpg",
       "title": {
-        "@id": "_:72eff59e85660c0be2ab8bfd3e422ee0"
+        "@id": "_:0c48dd2dd734f7e124c6c1312263ad2c"
       },
       "source": "soch",
       "tags": [
@@ -3580,7 +3578,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265046/MM+34089%282%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265046/MM+34089%282%29.jpg",
       "title": {
-        "@id": "_:24db4c2a9388e443dee81df9bb5b10be"
+        "@id": "_:db8a3f3094a579bb623f23e8afaa4e02"
       },
       "source": "soch",
       "tags": [
@@ -3589,10 +3587,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259233"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265261/MM+34110.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265261/MM+34110.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265256/MM+34110%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4265256/MM+34110%282%29.jpg",
       "title": {
-        "@id": "_:2f5f4407b7ddd10891e4be06c9f6d52f"
+        "@id": "_:ab4feac2dd59efb3f7b21ce7df4b60c8"
       },
       "source": "soch",
       "tags": [
@@ -3601,10 +3599,22 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259475"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264606/MM+34045%282%29.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264606/MM+34045%282%29.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264856/MM+34070%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264856/MM+34070%282%29.jpg",
       "title": {
-        "@id": "_:09e71d8a9247fcb574b89d32ab2633e5"
+        "@id": "_:342795ea7f8de88a90fcf1459a441533"
+      },
+      "source": "soch",
+      "tags": [
+        "botanical"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259213"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264611/MM+34045.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264611/MM+34045.jpg",
+      "title": {
+        "@id": "_:83a6cdf9993402a5315ab2efab8e5085"
       },
       "source": "soch",
       "tags": [
@@ -3613,10 +3623,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259167"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759611/representation",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759611/representation",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759615/representation",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/3759615/representation",
       "title": {
-        "@id": "_:06a6d3d29a3c64217dd4f00e782a2ad7"
+        "@id": "_:279778f041364f2227236c6c5ead3387"
       },
       "source": "soch",
       "tags": [
@@ -3628,7 +3638,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264666/MM+34051%282%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264666/MM+34051%282%29.jpg",
       "title": {
-        "@id": "_:12a35742154b5c41c8e30ecd19dbe71b"
+        "@id": "_:a8c8c4097c398763cd242b1c15b4c527"
       },
       "source": "soch",
       "tags": [
@@ -3640,7 +3650,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264596/MM+34044%282%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264596/MM+34044%282%29.jpg",
       "title": {
-        "@id": "_:c803f7d8fe6d6ff7ff158ce7f7938ace"
+        "@id": "_:bf73ee254eefd7c64dce01075e9f228b"
       },
       "source": "soch",
       "tags": [
@@ -3652,7 +3662,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264576/MM+34042%282%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264576/MM+34042%282%29.jpg",
       "title": {
-        "@id": "_:f43f5a03e7955c4d2e0e316d767c62f7"
+        "@id": "_:08c5c55613779b2d9d7b88386ecc8bfe"
       },
       "source": "soch",
       "tags": [
@@ -3661,10 +3671,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259162"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264741/MM+34058.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264741/MM+34058.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264736/MM+34058%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264736/MM+34058%282%29.jpg",
       "title": {
-        "@id": "_:39bc196d263580e2efd659a85ac815ca"
+        "@id": "_:c586bbfd886477e54d3fc1fe2f2ea6cf"
       },
       "source": "soch",
       "tags": [
@@ -3676,7 +3686,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264451/MM+34029.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264451/MM+34029.jpg",
       "title": {
-        "@id": "_:98bacc05ab41487050f9da2dc570142a"
+        "@id": "_:0e1b494794efe8cb612a39b43ebc7215"
       },
       "source": "soch",
       "tags": [
@@ -3688,7 +3698,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264731/MM+34057.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264731/MM+34057.jpg",
       "title": {
-        "@id": "_:c19f7ab82062d1a8abfd3f27542fb567"
+        "@id": "_:85715f20f21e48c9dcc8d46236f2e189"
       },
       "source": "soch",
       "tags": [
@@ -3697,10 +3707,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259200"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264961/MM+34080.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264961/MM+34080.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264956/MM+34080%281%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264956/MM+34080%281%29.jpg",
       "title": {
-        "@id": "_:9618d52da31ca04b520e2e701f1b231f"
+        "@id": "_:3b7b290d86110582cb6f680ab78ad2ef"
       },
       "source": "soch",
       "tags": [
@@ -3712,7 +3722,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264896/MM+34074%282%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264896/MM+34074%282%29.jpg",
       "title": {
-        "@id": "_:3a83ea77e9deaee6d48797c2ac97cbcd"
+        "@id": "_:a283f79015c71dee505340f78b2a35de"
       },
       "source": "soch",
       "tags": [
@@ -3724,7 +3734,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264791/MM+34063.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264791/MM+34063.jpg",
       "title": {
-        "@id": "_:4021ca2f2facd765ab3aa0b194f2ae6e"
+        "@id": "_:491fc232228e90205fd663fcbbf99361"
       },
       "source": "soch",
       "tags": [
@@ -3736,7 +3746,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264706/MM+34055%282%29.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264706/MM+34055%282%29.jpg",
       "title": {
-        "@id": "_:68064dfadda8f33bb03abd1f32d9d901"
+        "@id": "_:27b6d96f108079030ece97687a4b67c3"
       },
       "source": "soch",
       "tags": [
@@ -3745,10 +3755,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259198"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264676/MM+34052%282%29.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264676/MM+34052%282%29.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264681/MM+34052.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264681/MM+34052.jpg",
       "title": {
-        "@id": "_:0b1507832ac48bc76b9fa5c7c6ebb729"
+        "@id": "_:aa8fad45f3699636de9da06ef8e6c4b3"
       },
       "source": "soch",
       "tags": [
@@ -3757,10 +3767,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259195"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264641/MM+34048.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264641/MM+34048.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264636/MM+34048%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264636/MM+34048%282%29.jpg",
       "title": {
-        "@id": "_:4f1ed376032332999b2ea9e8e34d46e3"
+        "@id": "_:08e469cdf5823fc88533f45464886843"
       },
       "source": "soch",
       "tags": [
@@ -3769,10 +3779,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259191"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264511/MM+34035.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264511/MM+34035.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264506/MM+34035%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264506/MM+34035%282%29.jpg",
       "title": {
-        "@id": "_:55d4a7022a0e16750276321d8c5d82e2"
+        "@id": "_:098c35748d8a73eda7ea1978645fd517"
       },
       "source": "soch",
       "tags": [
@@ -3784,7 +3794,7 @@
       "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264481/MM+34032.jpg",
       "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264481/MM+34032.jpg",
       "title": {
-        "@id": "_:9e102dfeb57a0fcaebfe687f98e2f97d"
+        "@id": "_:21407278b9728dea18e036cd578b8856"
       },
       "source": "soch",
       "tags": [
@@ -3793,10 +3803,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259151"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264751/MM+34059.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264751/MM+34059.jpg",
+      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264746/MM+34059%282%29.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264746/MM+34059%282%29.jpg",
       "title": {
-        "@id": "_:2ca5182d011f4c053f6a58062f80da44"
+        "@id": "_:32e58cba62f28f4f8c3226f5555f6eae"
       },
       "source": "soch",
       "tags": [
@@ -3805,22 +3815,10 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259202"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264856/MM+34070%282%29.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-mhm/web/image/zoom/4264856/MM+34070%282%29.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25105799/0964.a.1040_rambak.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25105799/0964.a.1040_rambak.jpg",
       "title": {
-        "@id": "_:e2ae9f2f832905f7311a66a335ae1b39"
-      },
-      "source": "soch",
-      "tags": [
-        "botanical"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-mhm/web/object/4259213"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/25105795/0964.a.1040_ram.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/25105795/0964.a.1040_ram.jpg",
-      "title": {
-        "@id": "_:0bff1a0fe6a3a595b40c0c613c8e5cc0"
+        "@id": "_:302d7f9f42392d108a3c207df92503d6"
       },
       "source": "soch",
       "tags": [
@@ -3832,7 +3830,7 @@
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/2352505/0366.0078_bak.jpg",
       "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/2352505/0366.0078_bak.jpg",
       "title": {
-        "@id": "_:711fc66a3545979673e88310f96bbd66"
+        "@id": "_:9649a7f408cdb91989403e9fcc630fd0"
       },
       "source": "soch",
       "tags": [
@@ -3854,7 +3852,7 @@
       "img": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/2506373/1944.12.0024_alt.jpg",
       "thumb": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/2506373/1944.12.0024_alt.jpg",
       "title": {
-        "@id": "_:90c53bd3cecb735169a88bf6841f1b44"
+        "@id": "_:cc9e906070e896f322770da886d8f1ca"
       },
       "source": "soch",
       "tags": [
@@ -3936,7 +3934,7 @@
       "img": "https://samlingar.regionmuseet.se/files/fullsize/c80c3b725f6f67108c32674345f3da96.jpg",
       "thumb": "https://samlingar.regionmuseet.se/files/fullsize/c80c3b725f6f67108c32674345f3da96.jpg",
       "title": {
-        "@id": "_:04b9396143442da8086bdf33c67e11f7"
+        "@id": "_:d9f7316203c1b7f8d321901671bfd64d"
       },
       "source": "soch",
       "tags": [
@@ -3948,7 +3946,7 @@
       "img": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/52ea0f0cfb0f12b63de3ba68ddad4c81.jpg",
       "thumb": "https://sokisamlingar.sormlandsmuseum.se/files/fullsize/52ea0f0cfb0f12b63de3ba68ddad4c81.jpg",
       "title": {
-        "@id": "_:bab38e4131727d362aa51d6e402051bf"
+        "@id": "_:38ecb95e74e79be11472235400cc59ee"
       },
       "source": "soch",
       "tags": [
@@ -3957,9 +3955,9 @@
       "sourceUrl": "https://sokisamlingar.sormlandsmuseum.se/objects/c24-275015/"
     },
     {
-      "img": "https://carl.kulturen.com/web/image/zoom/865488/82612_000_07.jpg",
-      "thumb": "https://carl.kulturen.com/web/image/zoom/865488/82612_000_07.jpg",
-      "title": "aftonklänning, klänning",
+      "img": "https://carl.kulturen.com/web/image/zoom/865868/82612_000_06.jpg",
+      "thumb": "https://carl.kulturen.com/web/image/zoom/865868/82612_000_06.jpg",
+      "title": "Agneta Hanell",
       "source": "soch",
       "tags": [
         "Baroque"
@@ -3987,26 +3985,14 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/26903928"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/1109423/006986%28nitrat17x11%2C5%29.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-om/web/image/zoom/1109423/006986%28nitrat17x11%2C5%29.jpg",
+      "img": "https://collections.smvk.se/carlotta-om/web/image/zoom/429209/representation",
+      "thumb": "https://collections.smvk.se/carlotta-om/web/image/zoom/429209/representation",
       "title": "Sirén, Osvald",
       "source": "soch",
       "tags": [
         "Baroque"
       ],
       "sourceUrl": "https://collections.smvk.se/carlotta-om/web/object/202097"
-    },
-    {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275309/0964.d.1612_rambak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275309/0964.d.1612_rambak.jpg",
-      "title": {
-        "@id": "_:88a887e1710d387602cdae1c8e7b6a9d"
-      },
-      "source": "soch",
-      "tags": [
-        "Baroque"
-      ],
-      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/26275298"
     },
     {
       "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275017/0964.d.1591_rambak.jpg",
@@ -4019,8 +4005,20 @@
       "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/26275006"
     },
     {
-      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275004/0964.d.1590_rambak.jpg",
-      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275004/0964.d.1590_rambak.jpg",
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275301/0964.d.1612_glas.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275301/0964.d.1612_glas.jpg",
+      "title": {
+        "@id": "_:67dec27328702ad03ad82bc222dbfdab"
+      },
+      "source": "soch",
+      "tags": [
+        "Baroque"
+      ],
+      "sourceUrl": "https://collections.smvk.se/carlotta-em/web/object/26275298"
+    },
+    {
+      "img": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275000/0964.d.1590_ram.jpg",
+      "thumb": "https://collections.smvk.se/carlotta-em/web/image/zoom/26275000/0964.d.1590_ram.jpg",
       "title": "Svenska Missionsförbundet",
       "source": "soch",
       "tags": [
